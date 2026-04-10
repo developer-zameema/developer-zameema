@@ -1,4 +1,24 @@
-## Hi there 👋
+# Hi, I'm Zameema
+
+BCA student at Amity University
+Currently learning Python, AI fundamentals, and automation
+
+I use this space to build and track practical projects as I progress.
+
+## Current Focus
+
+* Python programming
+* Problem solving
+* Basics of automation
+
+## Projects
+
+Actively working on beginner-level projects and will be updating them here.
+
+## Goal
+
+To develop strong programming fundamentals and gradually move into real-world projects.
+
 
 <!--
 **developer-zameema/developer-zameema** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
